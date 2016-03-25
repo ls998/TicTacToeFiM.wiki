@@ -1,7 +1,7 @@
 _Tic Tac Toe: Friendship is Magic_ consists of several modules.
 There are 3 finished modules:
 * `equality` - The module that handles storing and sharing of character information
-* `friendshipframework` - The module that allows all the other modules to work together to form the game
+* `friendshipframework` - Module that connects other modules together
 * `ponyframework` - The module that handles game logic
 
 Two modules are currently in development:
